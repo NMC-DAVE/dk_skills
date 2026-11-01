@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Book Deep Reader"
+  short_description: "Deeply read and explain technical and scientific books"
+  default_prompt: "Use $read-technique-book to deeply read this technical or scientific book, systematically explain its core concepts and mechanisms, and generate a complete Chinese Markdown reading note."

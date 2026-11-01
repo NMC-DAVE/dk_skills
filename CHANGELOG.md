@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Added `read-technique-book`, a specialized deep-reading workflow for science and engineering books. Features a two-tier granularity strategy: default chapter-by-chapter detailed lectures (>= 2100 Chinese characters per chapter without merging) and part-by-part synthesis for massive volumes (>= 3000 characters per part). Enforces flowing prose, strict plain-language analogies, and bans boilerplate AI clichés and list-based summaries.
+
 - Added `idl-programming`, derived from vscode-idl 6.2.2: standalone runtime detection, compact official routine index, local-help and project-routine lookup, version-aware coding guidance, compilation and assertion-based test execution. Includes Node.js built-in-only helpers, mock-runtime tests, opt-in licensed IDL integration tests, and selective installation checks.
 
 - Added `paper-deep-reader`, a single-paper deep-reading workflow with canonical PDF organization, RIS/ENW export, page-level evidence, modular Chinese notes, validation scripts, and tests.
