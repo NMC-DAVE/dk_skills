@@ -1,0 +1,4 @@
+interface:
+  display_name: "批判性文献综述"
+  short_description: "按问题组织多篇文献，建立证据矩阵，比较研究并形成可研究的问题"
+  default_prompt: "请使用 $critical-literature-review，围绕我的研究问题整理文献证据，比较已有研究的贡献、分歧与边界，完成所需的综述或修改，并据证据提出研究机会。"
