@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研选题与研究问题设计"
+  short_description: "从文献证据形成候选研究问题，审查创新价值与实际条件，设计最小可行研究方案"
+  default_prompt: "请使用 $research-question-development，结合我的研究方向、已有文献和实际条件，形成有依据的候选研究问题，比较研究价值与可行性，并给出最小可行方案及进阶版本，供我选择。"

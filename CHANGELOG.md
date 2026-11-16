@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Added `research-question-development`, adapted from the user-provided Roxy article and Peters (2025): literature-grounded candidate questions, evidence comparison, core-study decomposition, feasibility review, and minimum/extended research designs. Includes a reusable worksheet, synthetic worked example, source attribution, and support for exploratory questions and researcher-led selection.
+
 - Added `critical-literature-review`, adapted from the user-provided Roxy article on literature reviews and its cited Fernandez (2019) framework: question-led searching, traceable evidence matrices, critical cross-study synthesis, evidence-grounded research questions, and argument-driven writing. Includes a reusable worksheet, synthesis guidance, source attribution, and scoped support for drafting or revising supplied material.
 
 - Added `paper-reproduction`, a staged research-model reproduction workflow covering implementation provenance and licenses, paper-to-code mapping, tensor and numerical checks, gradients and optimizer updates, and fixed-small-batch overfitting. Includes weather/spatiotemporal checks, debugging guidance, checklist/report templates, and full-training readiness assessment.

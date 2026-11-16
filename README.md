@@ -125,6 +125,7 @@ npx skills add https://github.com/NMC-DAVE/dk_skills/tree/main/skills/paper-deep
 | --- | --- | --- |
 | [`paper-deep-reader`](skills/paper-deep-reader/) | 深度阅读单篇科研论文，整理元数据、RIS/ENW、页级证据、模块化笔记与中文综合报告 | Python 3.10+；推荐 PyMuPDF，可选 Poppler；远程来源和权威元数据查询需要网络 |
 | [`critical-literature-review`](skills/critical-literature-review/) | 围绕研究问题检索和整理多篇文献，建立证据矩阵，比较贡献、分歧与边界，形成综述及可研究的问题；附工作底稿与综合示例 | 无强制外部依赖；外部检索需要网络与相应文献访问权限，也支持仅用给定材料 |
+| [`research-question-development`](skills/research-question-development/) | 从研究兴趣和文献证据形成候选问题，比较认识增量、替代解释与现实条件，交付最小可行方案及进阶版本；附选题底稿与综合示例 | 无强制外部依赖；外部检索需要网络与相应文献访问权限，也支持已有文献或候选问题起步 |
 | [`paper-reproduction`](skills/paper-reproduction/) | 复现论文核心模型，逐阶段验证代码来源、公式映射、张量、前向数值、梯度及固定小批次过拟合，附气象时空检查与报告模板 | 目标项目的 Python/PyTorch 环境及训练样本；开源检索需要网络；曲线使用项目已有绘图工具 |
 | [`idl-programming`](skills/idl-programming/) | 按本机版本编写、修改和调试 IDL 科学计算代码，检索官方/项目例程并编译和运行最小测试 | Node.js 18+ 内置模块；已许可的本机 IDL（本机集成验收使用 9.3）；优先本机帮助 |
 | [`deep-reading-assistant`](skills/deep-reading-assistant/) | 阅读书籍、手稿、PDF、EPUB 或文本，生成完整中文 Markdown 读书笔记 | 取决于源文件格式的读取工具；作者资料核验通常需要网络 |
@@ -192,6 +193,11 @@ dk_skills/
       scripts/
       tests/
     critical-literature-review/
+      SKILL.md
+      agents/
+      references/
+      templates/
+    research-question-development/
       SKILL.md
       agents/
       references/
