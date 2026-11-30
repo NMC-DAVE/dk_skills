@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Expanded `scientific-presentation` with 33 locally bundled reference slides from the supplied Youdao collection, page-specific visual readings and a denser editable heat-flow example.
+
 - Migrated `idl-programming` helpers, catalog generator, and tests from Python to Node.js built-ins. Installed IDL skills now require only Node.js and licensed IDL; command capabilities and structured results remain unchanged.
 
 ### Added

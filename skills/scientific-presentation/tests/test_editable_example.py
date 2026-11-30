@@ -19,7 +19,10 @@ class EditableExampleTest(unittest.TestCase):
             result = inspect_deck(path)
             self.assertEqual((result["slides"], result["total_seconds"]), (3, 135))
             self.assertTrue(all(p["has_notes"] for p in result["pages"]))
+            self.assertEqual(result["pages"][0]["charts_with_workbook"], 1)
             self.assertEqual(result["pages"][1]["charts_with_workbook"], 1)
+            self.assertEqual(result["pages"][1]["tables"], 1)
+            self.assertEqual(result["pages"][2]["charts_with_workbook"], 2)
             self.assertEqual(result["pages"][2]["tables"], 1)
             saved = Presentation(path)
             chart = next(s.chart for s in saved.slides[1].shapes if s.has_chart)
@@ -30,6 +33,12 @@ class EditableExampleTest(unittest.TestCase):
                 self.assertEqual(len(series.values), len(lengths))
                 for length, value in zip(lengths, series.values):
                     self.assertAlmostEqual(value, length / 4.0 + intercept)
+            data_table = next(s.table for s in saved.slides[1].shapes if s.has_table)
+            for row, length in enumerate(lengths, start=1):
+                self.assertEqual(float(data_table.cell(row, 0).text), length)
+                for column, intercept in [(2, .10), (3, .22)]:
+                    self.assertAlmostEqual(float(data_table.cell(row, column).text),
+                                           length / 4.0 + intercept)
 
     def test_missing_notes_or_duration_are_reported(self):
         with tempfile.TemporaryDirectory() as work:
