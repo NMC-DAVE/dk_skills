@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研汇报与项目答辩 PPT"
+  short_description: "从论文或申请书制作高信息密度、版式随内容变化的可编辑科研答辩 PPT"
+  default_prompt: "请用 $scientific-presentation 根据我的研究材料和参考样图制作可编辑 PPTX，按听众和时长安排逐页证据、版式与讲稿，并核对最终文件。"

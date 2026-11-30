@@ -123,6 +123,7 @@ npx skills add https://github.com/NMC-DAVE/dk_skills/tree/main/skills/paper-deep
 
 | 技能 | 用途 | 主要依赖 |
 | --- | --- | --- |
+| [`scientific-presentation`](skills/scientific-presentation/) | 从论文、报告或申请书制作可编辑科研 PPT，按科学关系组织逐页证据、差异化版式、图表与讲稿；附跨学科样例和成品检查脚本 | 可生成并渲染 PPTX 的工具；可选脚本使用 Python 3.9+ 与 python-pptx 1.0+ |
 | [`paper-deep-reader`](skills/paper-deep-reader/) | 深度阅读单篇科研论文，整理元数据、RIS/ENW、页级证据、模块化笔记与中文综合报告 | Python 3.10+；推荐 PyMuPDF，可选 Poppler；远程来源和权威元数据查询需要网络 |
 | [`critical-literature-review`](skills/critical-literature-review/) | 围绕研究问题检索和整理多篇文献，建立证据矩阵，比较贡献、分歧与边界，形成综述及可研究的问题；附工作底稿与综合示例 | 无强制外部依赖；外部检索需要网络与相应文献访问权限，也支持仅用给定材料 |
 | [`research-question-development`](skills/research-question-development/) | 从研究兴趣和文献证据形成候选问题，比较认识增量、替代解释与现实条件，交付最小可行方案及进阶版本；附选题底稿与综合示例 | 无强制外部依赖；外部检索需要网络与相应文献访问权限，也支持已有文献或候选问题起步 |
